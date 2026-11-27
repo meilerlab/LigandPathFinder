@@ -111,3 +111,14 @@ full_input.json      config template covering every key
 
 MIT — see [LICENSE.md](LICENSE.md). This applies to the Ligand PathFinder code
 only; Rosetta is licensed separately.
+
+---
+
+<p align="center">
+  <img src="docs/images/deNBI_Logo_rgb.jpg" alt="de.NBI — German Network for Bioinformatics Infrastructure" width="400">
+</p>
+
+<p align="center">
+  This is an approved de.NBI service. Please help us improve by taking our short
+  <a href="https://www.surveymonkey.de/r/denbi-service?sc=rbc&amp;tool=rlpf">user survey</a>.
+</p>
